@@ -2,7 +2,7 @@
 
 **Computer Science Student @ Universidade Federal Fluminense (UFF)**
 
-Interested in **Artificial Intelligence, Data Science, Software Development, and Cybersecurity**. You can check out my **[portfolio](https://gitlab.io)**.
+Interested in **Artificial Intelligence, Data Science, Software Development, and Cybersecurity**. You can check out my **[portfolio](https://portfolio-0ccab8.gitlab.io/)**.
 
 ### Other Projects
 
