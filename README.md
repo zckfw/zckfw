@@ -8,4 +8,4 @@ Interested in **Artificial Intelligence, Data Science, Software Development, and
 
 Additional projects that I can't host here are available on my GitLab.
 
-**[GitLab — 0xF33](https://gitlab.com)**
+**[GitLab — 0xF33](https://gitlab.com/users/0xF33/projects)**
